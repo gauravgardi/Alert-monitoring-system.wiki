@@ -16,5 +16,6 @@ The project so far includes :
 * a simple IMU based fall detection and alert method. We developed a new algorithm to tackle the problem of False positive. It can differentiate between real falls and Activities of Daily Living(ADL) or fall-like activities like siting suddenly or sleeping which might give a spike in sensor readings. As it is only meant for elderly, our algorithm does not differentiatega between a jump and a real fall as an elderly is not likely to jump.
 * a simple android application made using MIT App Inventor to create memo with simple record and play feature to act as a reminder.     
 
-References - 1. http://www.ece.tufts.edu/ee/194HHW/papers/01617246.pdf  
-             2. https://pdfs.semanticscholar.org/379e/e00a4ae24e6d50e76fbb9f8150ae99168ac3.pdf
+References :  
+1. http://www.ece.tufts.edu/ee/194HHW/papers/01617246.pdf  
+2. https://pdfs.semanticscholar.org/379e/e00a4ae24e6d50e76fbb9f8150ae99168ac3.pdf

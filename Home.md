@@ -17,4 +17,4 @@ The project so far includes :
 * a simple android application made using MIT App Inventor to create memo with simple record and play feature to act as a reminder.     
 
 References - 1. http://www.ece.tufts.edu/ee/194HHW/papers/01617246.pdf
-             2. https://pdfs.semanticscholar.org/379e/e00a4ae24e6d50e76fbb9f8150ae99168ac3.pdf
+                     2. https://pdfs.semanticscholar.org/379e/e00a4ae24e6d50e76fbb9f8150ae99168ac3.pdf
